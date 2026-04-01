@@ -1,0 +1,17 @@
+results/
+manual-visualize-latents.ipynb
+search_by_word.py
+search_latents.py
+words_alpha.txt
+MorphoLEX_en.xlsx
+*.pkl
+*.h5
+sae_analysis_manifest_with_profane_samples.csv
+sae_analysis_manifest.csv
+sae_analysis_manifest_annotated.csv
+sae_test_manifest_annotated_progress.csv
+sae_test_manifest_clean.csv
+test_latents.csv
+auto-phone-latents.pyauto-phone-latent-finder.py
+table.tex
+__pycache__/
